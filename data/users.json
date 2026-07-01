@@ -1,0 +1,8 @@
+[
+  { "email": "george.bluth@reqres.in",   "password": "pistol" },
+  { "email": "janet.weaver@reqres.in",   "password": "pistol" },
+  { "email": "emma.wong@reqres.in",      "password": "pistol" },
+  { "email": "eve.holt@reqres.in",       "password": "cityslicka" },
+  { "email": "charles.morris@reqres.in", "password": "pistol" },
+  { "email": "tracey.ramos@reqres.in",   "password": "pistol" }
+]

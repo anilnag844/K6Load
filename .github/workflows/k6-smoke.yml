@@ -1,0 +1,24 @@
+name: K6 Smoke Checks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install k6
+        uses: grafana/setup-k6-action@v1
+
+      # Runs the shortest full API flow (~2min) as a fast sanity check.
+      # Browser tests (tests/browser/**) need a Chromium runtime and are
+      # intended for local or Grafana Cloud runs, not this CI job.
+      - name: Run auth-flow scenarios
+        uses: grafana/run-k6-action@v1
+        with:
+          path: tests/api/scenarios/auth-flow.test.js

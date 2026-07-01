@@ -1,0 +1,20 @@
+{
+  "name": "k6load",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "K6 performance testing framework for API and browser load testing",
+  "scripts": {
+    "test:load": "k6 run tests/api/load/user-list-load.test.js",
+    "test:stress": "k6 run tests/api/stress/login-stress.test.js",
+    "test:spike": "k6 run tests/api/spike/register-spike.test.js",
+    "test:soak": "k6 run tests/api/soak/user-flow-soak.test.js",
+    "test:scenarios": "k6 run tests/api/scenarios/auth-flow.test.js",
+    "test:browser:smoke": "k6 run tests/browser/smoke/home-smoke.test.js",
+    "test:browser:vitals": "k6 run tests/browser/web-vitals/home-login-vitals.test.js",
+    "test:browser:load": "k6 run tests/browser/load/home-login-load.test.js"
+  },
+  "devDependencies": {
+    "@types/k6": "^0.54.2"
+  }
+}
